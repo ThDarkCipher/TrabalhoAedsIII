@@ -1,0 +1,180 @@
+Origem: 2476, Destino: 1339
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[2476, 1912, 58, 107, 1339]
+Custo:4
+Tempo de execução: 7.12052s
+Memória utilizada: 0.02MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [2476, 1912, 58, 107, 1339]
+Custo: 4
+Tempo de execução: 0.38074s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+O processo de Floyd-Warshall demorou muito tempo para ser concluído. Interrompendo...
+-------------------------------------------------------------
+Origem: 1606, Destino: 1929
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[1606, 107, 58, 1912, 1929]
+Custo:4
+Tempo de execução: 5.16421s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [1606, 1740, 428, 1912, 1929]
+Custo: 4
+Tempo de execução: 0.17759s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+O processo de Floyd-Warshall demorou muito tempo para ser concluído. Interrompendo...
+-------------------------------------------------------------
+Origem: 2239, Destino: 911
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[2239, 1465, 107, 911]
+Custo:3
+Tempo de execução: 1.93314s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [2239, 1465, 107, 911]
+Custo: 3
+Tempo de execução: 0.20109s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+O processo de Floyd-Warshall demorou muito tempo para ser concluído. Interrompendo...
+-------------------------------------------------------------
+Origem: 331, Destino: 2177
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[331, 0, 58, 1912, 2177]
+Custo:4
+Tempo de execução: 3.87400s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [331, 0, 58, 1912, 2177]
+Custo: 4
+Tempo de execução: 0.17393s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+O processo de Floyd-Warshall demorou muito tempo para ser concluído. Interrompendo...
+-------------------------------------------------------------
+Origem: 2295, Destino: 3886
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[2295, 1577, 107, 1085, 3886]
+Custo:4
+Tempo de execução: 6.13455s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [2295, 1577, 107, 1085, 3886]
+Custo: 4
+Tempo de execução: 0.20488s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+O processo de Floyd-Warshall demorou muito tempo para ser concluído. Interrompendo...
+-------------------------------------------------------------
+Origem: 3194, Destino: 1114
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[3194, 1684, 107, 1114]
+Custo:3
+Tempo de execução: 2.00423s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [3194, 1684, 107, 1114]
+Custo: 3
+Tempo de execução: 0.21192s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+O processo de Floyd-Warshall demorou muito tempo para ser concluído. Interrompendo...
+-------------------------------------------------------------
+Origem: 5, Destino: 1476
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[5, 0, 107, 1476]
+Custo:3
+Tempo de execução: 1.86460s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [5, 0, 107, 1476]
+Custo: 3
+Tempo de execução: 0.13567s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+O processo de Floyd-Warshall demorou muito tempo para ser concluído. Interrompendo...
+-------------------------------------------------------------
+Origem: 3981, Destino: 4005
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[3981, 3980, 4005]
+Custo:2
+Tempo de execução: 0.07503s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [3981, 3998, 4005]
+Custo: 2
+Tempo de execução: 0.27956s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+O processo de Floyd-Warshall demorou muito tempo para ser concluído. Interrompendo...
+-------------------------------------------------------------
+Origem: 3050, Destino: 3842
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[3050, 1684, 860, 698, 3437, 3842]
+Custo:5
+Tempo de execução: 7.32045s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [3050, 1684, 107, 1085, 3437, 3842]
+Custo: 5
+Tempo de execução: 0.22542s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+O processo de Floyd-Warshall demorou muito tempo para ser concluído. Interrompendo...
+-------------------------------------------------------------
+Origem: 723, Destino: 2881
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[723, 686, 698, 860, 1684, 2881]
+Custo:5
+Tempo de execução: 2.09089s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [723, 745, 698, 860, 1684, 2881]
+Custo: 5
+Tempo de execução: 0.19015s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+O processo de Floyd-Warshall demorou muito tempo para ser concluído. Interrompendo...
+-------------------------------------------------------------
+media custo dijkstra: 3.7
+media tempo dijkstra: 3.758162331581116s
+media memoria dijkstra: 0.0032058000000000004MB
+media custo bellmanford: 3.7
+media tempo bellmanford: 0.218093204498291s
+media memoria bellmanford: 0.0017824MB
+media custo floyd: 0
+media tempo floyd: 0s
+media memoria floyd: 0MB
+Processamento concluído.

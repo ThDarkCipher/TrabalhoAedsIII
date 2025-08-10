@@ -1,0 +1,220 @@
+Origem: 279, Destino: 257
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[279, 226, 60, 88, 196, 257]
+Custo:12
+Tempo de execução: 0.01081s
+Memória utilizada: 0.02MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [279, 226, 60, 88, 196, 257]
+Custo: 12
+Tempo de execução: 0.01268s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Floyd-Warshall:
+Caminho mínimo: [279, 226, 60, 88, 196, 257]
+Custo: 12
+Tempo de execução: 3.40563s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Origem: 206, Destino: 225
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[206, 168, 79, 284, 225]
+Custo:11
+Tempo de execução: 0.00884s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [206, 168, 79, 284, 225]
+Custo: 11
+Tempo de execução: 0.01058s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Floyd-Warshall:
+Caminho mínimo: [206, 168, 79, 284, 225]
+Custo: 11
+Tempo de execução: 3.32759s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Origem: 163, Destino: 232
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[163, 156, 188, 232]
+Custo:12
+Tempo de execução: 0.00856s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [163, 156, 188, 232]
+Custo: 12
+Tempo de execução: 0.01045s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Floyd-Warshall:
+Caminho mínimo: [163, 156, 188, 232]
+Custo: 12
+Tempo de execução: 3.44145s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Origem: 223, Destino: 252
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[223, 120, 86, 210, 252]
+Custo:18
+Tempo de execução: 0.01505s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [223, 120, 86, 210, 252]
+Custo: 18
+Tempo de execução: 0.00851s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Floyd-Warshall:
+Caminho mínimo: [223, 172, 129, 236, 24, 13, 197, 252]
+Custo: 19
+Tempo de execução: 3.30241s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Origem: 83, Destino: 101
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[83, 114, 231, 296, 274, 67, 101]
+Custo:11
+Tempo de execução: 0.00790s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [83, 114, 231, 296, 274, 67, 101]
+Custo: 11
+Tempo de execução: 0.00645s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Floyd-Warshall:
+Caminho mínimo: [83, 114, 34, 152, 41, 101]
+Custo: 12
+Tempo de execução: 3.41151s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Origem: 171, Destino: 129
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[171, 39, 59, 129]
+Custo:6
+Tempo de execução: 0.00383s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [171, 39, 59, 129]
+Custo: 6
+Tempo de execução: 0.00693s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Floyd-Warshall:
+Caminho mínimo: [171, 39, 59, 129]
+Custo: 6
+Tempo de execução: 3.32971s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Origem: 282, Destino: 145
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[282, 156, 80, 194, 145]
+Custo:11
+Tempo de execução: 0.00963s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [282, 156, 80, 194, 145]
+Custo: 11
+Tempo de execução: 0.00900s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Floyd-Warshall:
+Caminho mínimo: [282, 156, 80, 194, 145]
+Custo: 11
+Tempo de execução: 3.51653s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Origem: 41, Destino: 5
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[41, 152, 282, 156, 5]
+Custo:10
+Tempo de execução: 0.00885s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [41, 152, 282, 156, 5]
+Custo: 10
+Tempo de execução: 0.00678s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Floyd-Warshall:
+Caminho mínimo: [41, 152, 282, 156, 5]
+Custo: 10
+Tempo de execução: 3.31626s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Origem: 231, Destino: 290
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[231, 296, 131, 298, 290]
+Custo:9
+Tempo de execução: 0.00852s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [231, 296, 131, 298, 290]
+Custo: 9
+Tempo de execução: 0.00956s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Floyd-Warshall:
+Caminho mínimo: [231, 296, 131, 298, 290]
+Custo: 10
+Tempo de execução: 3.26929s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Origem: 41, Destino: 48
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[41, 152, 34, 224, 192, 48]
+Custo:9
+Tempo de execução: 0.00741s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [41, 152, 34, 224, 192, 48]
+Custo: 9
+Tempo de execução: 0.00597s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Floyd-Warshall:
+Caminho mínimo: [41, 152, 34, 224, 192, 48]
+Custo: 9
+Tempo de execução: 3.25340s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+media custo dijkstra: 10.9
+media tempo dijkstra: 0.008941102027893066s
+media memoria dijkstra: 0.0032274000000000005MB
+media custo bellmanford: 10.9
+media tempo bellmanford: 0.008691835403442382s
+media memoria bellmanford: 0.0017824MB
+media custo floyd: 11.2
+media tempo floyd: 3.357378602027893s
+media memoria floyd: 0.001752MB
+Processamento concluído.

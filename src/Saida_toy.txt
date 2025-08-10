@@ -1,0 +1,152 @@
+Origem: 1, Destino: 4
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[1, 4]
+Custo:3
+Tempo de execução: 0.00531s
+Memória utilizada: 0.02MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [1, 4]
+Custo: 3
+Tempo de execução: 0.00624s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Floyd-Warshall:
+Caminho mínimo: [1, 4]
+Custo: 3
+Tempo de execução: 0.00552s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Origem: 3, Destino: 2
+Processando...
+-------------------------------------------------------------
+Nenhum resultado retornado do processo Dijkstra.
+Origem: 3, Destino: 4
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[3, 4]
+Custo:3
+Tempo de execução: 0.00582s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [3, 4]
+Custo: 3
+Tempo de execução: 0.00495s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Floyd-Warshall:
+Caminho mínimo: [3, 4]
+Custo: 3
+Tempo de execução: 0.00493s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Origem: 3, Destino: 2
+Processando...
+-------------------------------------------------------------
+Nenhum resultado retornado do processo Dijkstra.
+Origem: 0, Destino: 1
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[0, 2, 1]
+Custo:4
+Tempo de execução: 0.00515s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [0, 2, 1]
+Custo: 4
+Tempo de execução: 0.00466s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Floyd-Warshall:
+Caminho mínimo: [0, 2, 1]
+Custo: 4
+Tempo de execução: 0.00578s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Origem: 4, Destino: 0
+Processando...
+-------------------------------------------------------------
+Nenhum resultado retornado do processo Dijkstra.
+Origem: 3, Destino: 4
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[3, 4]
+Custo:3
+Tempo de execução: 0.00557s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [3, 4]
+Custo: 3
+Tempo de execução: 0.00655s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Floyd-Warshall:
+Caminho mínimo: [3, 4]
+Custo: 3
+Tempo de execução: 0.00596s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Origem: 2, Destino: 1
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[2, 1]
+Custo:2
+Tempo de execução: 0.00789s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [2, 1]
+Custo: 2
+Tempo de execução: 0.00565s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Floyd-Warshall:
+Caminho mínimo: [2, 1]
+Custo: 2
+Tempo de execução: 0.00552s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Origem: 4, Destino: 0
+Processando...
+-------------------------------------------------------------
+Nenhum resultado retornado do processo Dijkstra.
+Origem: 3, Destino: 4
+Processando...
+-------------------------------------------------------------
+Algoritmo de Dijkstra:
+Caminho minimo:[3, 4]
+Custo:3
+Tempo de execução: 0.00595s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Bellman-Ford:
+Caminho mínimo: [3, 4]
+Custo: 3
+Tempo de execução: 0.00627s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+Algoritmo Floyd-Warshall:
+Caminho mínimo: [3, 4]
+Custo: 3
+Tempo de execução: 0.00628s
+Memória utilizada: 0.00MB
+-------------------------------------------------------------
+media custo dijkstra: 3.0
+media tempo dijkstra: 0.005946596463521321s
+media memoria dijkstra: 0.004224333333333333MB
+media custo bellmanford: 3.0
+media tempo bellmanford: 0.005721608797709147s
+media memoria bellmanford: 0.001836MB
+media custo floyd: 3.0
+media tempo floyd: 0.005665381749471028s
+media memoria floyd: 0.001778666666666667MB
+Processamento concluído.
